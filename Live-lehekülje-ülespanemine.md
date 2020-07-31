@@ -24,8 +24,8 @@ Kui master branchi arenduses on live-i kõlbulik seis
 
  samm 4. vajuta publish nuppu
 
-See käivitab GitHub action - Build and publish LIVE site ja stable's olev versioon laetakse serverisse
-Kui valid GitHub ülemisest menüüst Action, siis peaksid nägema käivitunud workflow'd (kollene ring- protsess käib, punane rist- midagi läks valesti, roheline linnuke- site on üleval)
+See käivitab GitHub action - Build and publish LIVE site ja stable's olev versioon laetakse serverisse.
+Kui valid GitHub ülemisest menüüst ACTIONS, siis peaksid nägema käivitunud workflow'd (kollene ring- protsess käib, punane rist- midagi läks valesti, roheline linnuke- site on üleval)
 Lahti klõpsates näed, mis parasjagu toimub
 
 
