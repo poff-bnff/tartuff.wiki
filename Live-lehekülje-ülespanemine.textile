@@ -9,7 +9,7 @@ Variant 1: Kui master branchi arenduses on live-i kõlbulik seis
 
  samm 1. Kui master branch'is on avaldamiskõlbulik site, siis: tee pull request masterist stable branch'i
 
- samm 2. Mine GitHub'is projekti lehele (https://github.com/poff-bnff/tartuff), paremalt servast vali Releases - create a new realease
+ samm 2. Mine GitHub'is projekti lehele (https://github.com/poff-bnff/tartuff), paremalt servast vali Releases - create a new release
  samm 3. * Tag version = järgmise versiooni nr (nt 0.0.1), 
          * **Target: Stable**
          * Release title = kirjuta oma versiooni pealkiri
@@ -25,7 +25,7 @@ Varinat 2: Kui live leheküljel on vaja teha väike parandus ilma kaasamata kogu
 Kontrolli üle, et stable'is oleks olemas muudatus, mida tahad üles panna. 
 
 edasi sama nagu eelmises variandis...
- samm 2. Mine GitHub'is projekti lehele (https://github.com/poff-bnff/tartuff), paremalt servast vali Releases - create a new realease
+ samm 2. Mine GitHub'is projekti lehele (https://github.com/poff-bnff/tartuff), paremalt servast vali Releases - create a new release
  samm 3. * Tag version = järgmise versiooni nr (nt 0.0.1), 
          * **Target: Stable**
          * Release title = kirjuta oma versiooni pealkiri
