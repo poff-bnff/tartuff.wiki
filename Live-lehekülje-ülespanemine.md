@@ -14,7 +14,7 @@ Live lehekülje release tehakse alati stable branch'ist (GitHub action'isse on s
 Kui master branchi arenduses on live-i kõlbulik seis
 
 1. Kui master branch'is on avaldamiskõlbulik site, siis: tee pull request masterist stable branch'i
-> 1.1.1. Github Destop'is vali **Current Branch** -> **Stable**
+> 1.1.1. Github Destop'is vali **Current Branch** **MASTER**-> **Stable**
 > 1.1.2. Menüüst vali **Branch** -> **Update from master**
 
 2. Mine GitHub'is projekti lehele (https://github.com/poff-bnff/tartuff), paremalt servast vali Releases - create a new release
