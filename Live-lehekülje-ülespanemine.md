@@ -13,16 +13,18 @@ Live lehekülje release tehakse alati stable branch'ist (GitHub action'isse on s
 ### Variant 1
 Kui master branchi arenduses on live-i kõlbulik seis
 
- samm 1. Kui master branch'is on avaldamiskõlbulik site, siis: tee pull request masterist stable branch'i
+1. Kui master branch'is on avaldamiskõlbulik site, siis: tee pull request masterist stable branch'i
+> 1.1.1. Github Destop'is vali **Current Branch** -> **Stable**
+> 1.1.2. Menüüst vali **Branch** -> **Update from master**
 
- samm 2. Mine GitHub'is projekti lehele (https://github.com/poff-bnff/tartuff), paremalt servast vali Releases - create a new release
+2. Mine GitHub'is projekti lehele (https://github.com/poff-bnff/tartuff), paremalt servast vali Releases - create a new release
 
- samm 3. * Tag version = järgmise versiooni nr (nt 0.0.1), 
+3. * Tag version = järgmise versiooni nr (nt 0.0.1), 
          * **Target: Stable**
          * Release title = kirjuta oma versiooni pealkiri
          * Kui on pre- realease siis lisa alla linnuke (This is a pre-release) ette
 
- samm 4. vajuta publish nuppu
+4. vajuta publish nuppu
 
 See käivitab GitHub action - Build and publish LIVE site ja stable's olev versioon laetakse serverisse.
 Kui valid GitHub ülemisest menüüst ACTIONS, siis peaksid nägema käivitunud workflow'd (kollene ring- protsess käib, punane rist- midagi läks valesti, roheline linnuke- site on üleval)
