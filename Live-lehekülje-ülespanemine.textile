@@ -1,11 +1,15 @@
 
-Live lehekülje laeb serverisse üles GitHub'i action - Build and publish LIVE site (.github\workflows\stable.yml). 
+Live lehekülje laeb serverisse üles GitHub'i action - Build and publish LIVE site (.github\workflows\stable.yml).
+
+Github.com -> ACTIONS -> WORKFLOWS -> **Build and publish LIVE site
+
 Live action on kirjutatud selle järgi - https://github.com/SamKirkland/FTP-Deploy-Action
 Live lehekülje release tehakse alati stable branch'ist (GitHub action'isse on see sisse kirjutatud ja teisiti ei saagi)
 
 Kuidas saada live'i:
 
-Variant 1: Kui master branchi arenduses on live-i kõlbulik seis
+Variant 1: 
+Kui master branchi arenduses on live-i kõlbulik seis
 
  samm 1. Kui master branch'is on avaldamiskõlbulik site, siis: tee pull request masterist stable branch'i
 
