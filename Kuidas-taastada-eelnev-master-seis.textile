@@ -1,0 +1,11 @@
+Kuidas taastada master toimiv seis?
+
+GitHub lehelt, valid Pull requests (https://github.com/poff-bnff/tartuff/pulls )
+Kliki suletud (Closed) 
+Valid haru, mis probleemi põhjustab ja vali Revert. 
+  (viimane töötav ja samm-sammult tagasi, kui katkist haru on korduvalt lisatud)
+  Ei saa tagasi võtta, kui antud haru sisu on juba muutunud.
+Tee revert'ile Pull request
+
+
+Spikker: https://docs.github.com/en/github/administering-a-repository/deleting-and-restoring-branches-in-a-pull-request
