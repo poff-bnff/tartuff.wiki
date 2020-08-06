@@ -36,3 +36,18 @@ Kokkulepped
 - HTML ja Pug süntaks ei ole segamini;
 
 - inline JS viia välisesse JSi (_scripts kaustas).
+
+
+## YAML failides:
+
+- Ilma ' ja algusesse pole vaja /.
+
+  `path: '/articles'`
+
+- Source kataloog on `/.` Võiks mitte kasutada relative pathe.
+
+  `articles: ../article/data.yaml`
+
+- Mis see on? Mitmerealise väärtuse jaoks on `|`
+
+  `filmSynopsis_et: "Seouli 8-klassi õpilase Eun-hee isiklikud läbielamised, esimene\`
