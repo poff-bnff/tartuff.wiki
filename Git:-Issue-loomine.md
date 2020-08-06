@@ -6,7 +6,7 @@ Lehe ülemisest servast kliki **Issues**
 
 **New issue** (roheline nupp paremal)
 
-Lisa ül seletav pealkiri (# tekib automaatselt ise)
+Lisa Issue't seletav pealkiri (# tekib automaatselt ise)
 
 Paremast servast saad valida:
 * Assignees (kellele lahendamise suunad, saad ka endale määrata)
