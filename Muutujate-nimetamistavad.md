@@ -1,5 +1,8 @@
-Muutujate nimetamise tavad: 
+Kuidas meie oma muutujaid nimetame: 
 
+siit saab lugeda lisa infot: 
+
+https://en.wikipedia.org/wiki/Naming_convention_(programming)
 https://dev.to/danialmalik/a-beginner-s-guide-to-clean-code-part1-naming-conventions-139l
 
 **koodis_defineeritud_muutuja**
@@ -10,6 +13,7 @@ funktsioonid/meetodid suurealgustähega ja camelcase. funktsiooni/meetodi nimes 
 
 **filmName**
 andmebaasis muutujad - väikse algustähega camelcase
+PS! filmName_en - kui on keelelaiend
 
-constandid
+**CONSTANDID**
 SCREAMING_SNAKE_CASE
