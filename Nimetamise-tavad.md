@@ -10,3 +10,6 @@ funktsioonid/meetodid suurealgustähega ja camelcase. funktsiooni/meetodi nimes 
 
 **filmName**
 andmebaasis muutujad - väikse algustähega camelcase
+
+constandid
+SCREAMING_SNAKE_CASE
