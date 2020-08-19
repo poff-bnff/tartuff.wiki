@@ -1,6 +1,10 @@
 ### Backend
 
-Mongo baas + Strapi, nii, et Mongo baas on meie hostitav, st Strapist eraldi, nii, et Strapi ebastabiilsus ei seaks ohtu meie endmeid?
-Kui strapi feilib, siis varutee mongo baasist andmeid ENTU SSGäle saada ka teisel teel?
+Strapi install - Digital Oceanis, ühel kindlal IP aadressil.
+Peaks selle suunama näiteks admin.poff.ee peale? Et adminnid ja toimetajad hakkavad tööle seal?
 
-E et Baasi ja CMS'i kihid oleks kah eraldi ja vajadusel välja vahetatavad?
+Strapi hosting: 
+1. Kas Digital Ocean on parim koht?
+2. Kuidas Strai instantsi backup'ida, nii konfi kui andmeid?
+3. Kuidas me mahtu / võimsust juurde saame, kui vajadus tekib?
+4. Mida Tauno soovitab?
